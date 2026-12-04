@@ -1,0 +1,17 @@
+{
+  "generatedAt": "2025-04-04T18:00:00Z",
+  "manifest": [
+    { "id": "demo-alpha" },
+    { "id": "demo-bravo" },
+    { "id": "demo-charlie" }
+  ],
+  "publications": [
+    { "id": "demo-bravo", "status": "published", "observedAt": "2025-04-02T12:10:00Z" },
+    { "id": "demo-charlie", "status": "published", "observedAt": "2025-04-02T12:20:00Z" },
+    { "id": "demo-alpha", "status": "published", "observedAt": "2025-04-02T12:00:00Z" }
+  ],
+  "measurements": [
+    { "id": "demo-bravo", "views": 0, "observedAt": "2025-04-04T10:30:00Z" },
+    { "id": "demo-alpha", "views": 12, "observedAt": "2025-04-03T09:00:00Z" }
+  ]
+}
